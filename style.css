@@ -1,0 +1,505 @@
+/* 🌌 BACKGROUND */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: black;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ✨ MOVING STARS */
+.stars {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: url("https://www.transparenttextures.com/patterns/stardust.png");
+  animation: moveStars 120s linear infinite;
+  opacity: 0.8;
+  z-index: -2;
+}
+
+@keyframes moveStars {
+  from {background-position: 0 0;}
+  to {background-position: 10000px 5000px;}
+}
+
+/* 🌌 HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 34px;
+  text-shadow: 0 0 10px cyan, 0 0 20px blue;
+}
+
+/* 🔘 NAV BUTTONS */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nav-btn {
+  padding: 10px 14px;
+  border: 1px solid cyan;
+  background: rgba(0,0,0,0.4);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-shadow: 0 0 5px cyan;
+}
+
+.nav-btn:hover {
+  background: cyan;
+  color: black;
+  transform: scale(1.1);
+  box-shadow: 0 0 20px cyan;
+}
+
+/* 📄 PAGE SYSTEM */
+.page {
+  display: none;
+  padding: 40px;
+}
+
+.page.active {
+  display: block;
+}
+
+/* 🪐 HERO */
+.hero {
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 40px;
+  text-shadow: 0 0 10px cyan, 0 0 25px blue;
+}
+
+/* 🪐 PLANET CARD */
+.planet-card {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,255,255,0.3);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(0,255,255,0.2);
+  animation: fade 0.6s ease;
+}
+
+/* 🖼 IMAGE */
+.planet-card img {
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px cyan;
+}
+
+/* 💡 TEXT GLOW */
+.planet-card h2 {
+  text-shadow: 0 0 10px white, 0 0 20px cyan;
+}
+
+.planet-card p {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+/* ✨ FADE */
+@keyframes fade {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* 🌌 FOOTER */
+.footer-glow {
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+  background: rgba(0,0,0,0.8);
+  border-top: 1px solid cyan;
+  box-shadow: 0 0 25px cyan;
+}
+
+.footer-glow h3 {
+  text-shadow: 0 0 10px cyan;
+}
+
+.social-icons a {
+  font-size: 22px;
+  margin: 0 10px;
+  text-decoration: none;
+  text-shadow: 0 0 10px cyan;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.3);
+  color: cyan;
+}
+
+.copy {
+  opacity: 0.7;
+  font-size: 13px;
+}
+
+.frame {
+  width: 260px;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid white;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  transition: 0.4s ease;
+
+  /* CENTER EVERYTHING */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* IMAGE */
+.planet-card img {
+  width: 200px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* PLANET NAME */
+.frame p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+
+  /* PARAGRAPH FIX */
+  width: 90%;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* OPTIONAL: DESCRIPTION TEXT (if you have more text) */
+.frame .desc {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #ddd;
+  width: 95%;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* HOVER EFFECT */
+.frame:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px cyan;
+  border-color: cyan;
+}
+
+/* THE FOOTER TEXT GLOW */
+.footer-glow {
+  position: relative;
+  text-align: center;
+  padding: 30px 20px;
+  background: rgba(0,0,0,0.8);
+  border-top: 1px solid rgba(0,255,255,0.3);
+  box-shadow: 0 -5px 20px rgba(0,255,255,0.3);
+}
+
+.footer-glow h3 {
+  color: white;
+  text-shadow: 0 0 10px white,
+               0 0 20px cyan,
+               0 0 30px blue;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 22px;
+  color: white;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: cyan;
+  transform: scale(1.3);
+  text-shadow: 0 0 10px cyan;
+}
+
+.copy {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+
+/* HOME SECTION LAYOUT FOR WEB */
+.home-container {
+  display: flex;
+  align-items: center;        
+  justify-content: space-between;
+  gap: 40px;                  
+  padding: 40px;
+}
+
+/* VIDEO BOX CENTER STYLE */
+.video-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+/* VIDEO STYLING */
+.video-box video {
+  width: 500px;
+  height: 300px;
+  border-radius: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.15),
+              0 0 60px rgba(120, 180, 255, 0.2);
+  object-fit: cover;
+  background: black;
+  transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.video-box video:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.25),
+              0 0 80px rgba(120, 180, 255, 0.4);
+}
+
+/* MAIN LAYOUT */
+.media-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 50px;
+}
+
+/* LEFT SIDE STACK (2 IMAGES) */
+.left-box {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* IMAGE STYLE */
+.image-box img {
+  width: 450px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 2px solid rgba(255,255,255,0.2);
+  box-shadow: 0 0 25px rgba(255,255,255,0.15),
+              0 0 60px rgba(120,180,255,0.2);
+}
+
+/* VIDEO RIGHT SIDE */
+.video-box video {
+  width: 500px;
+  height: 460px;
+  border-radius: 15px;
+  border: 2px solid rgba(255,255,255,0.2);
+  box-shadow: 0 0 25px rgba(255,255,255,0.15),
+              0 0 60px rgba(120,180,255,0.2);
+  object-fit: cover;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 1100px) {
+  .media-container {
+    flex-direction: column;
+  }
+
+  .video-box video,
+  .image-box img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* VIDEO SIZE IN IFRAME */
+.video-box iframe {
+  width: 500px;
+  height: 300px;
+  border-radius: 10px;
+}
+
+/* THE OPTIONAL: RESPONSIVE (MOBILE) */
+@media (max-width: 768px) {
+  .home-container {
+    flex-direction: column;   
+    text-align: center;
+  }
+
+  .video-box {
+    justify-content: center;
+  }
+}
+
+/* HIDE THE AUDIO ELEMENT BUT KEEP IT PLAYING */
+audio {
+  display: none;
+}
+
+.highlight {
+  font-size: 42px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+
+/* GLOW TITLE TEXT  */
+.highlight {
+  font-size: 42px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow:
+    0 0 5px #00f0ff,
+    0 0 10px #00f0ff,
+    0 0 20px #00f0ff,
+    0 0 40px #0088ff;
+}
+
+
+/* THE ANIMATION SLIDE*/
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*THE MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .home-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .video-box {
+    justify-content: center;
+  }
+
+  .video-box video {
+    width: 100%;
+  }
+}
+
+
+.slides {
+  display: flex;
+  width: 100%;
+  transition: transform 0.6s ease-in-out;
+}
+
+.planet-card {
+  min-width: 100%;
+}
+
+/* WEB GLOBAL SHINY WHITE TEXT*/
+h1, h2, h3, p, span, a, button {
+  color: white;
+  text-shadow: 0 0 5px rgba(255,255,255,0.6),
+               0 0 10px rgba(0,255,255,0.4),
+               0 0 20px rgba(0,255,255,0.3);
+}
+
+/* WEB HEADER STYLE PAGE*/
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  text-shadow: 0 0 10px white,
+               0 0 20px cyan,
+               0 0 40px blue;
+  transition: 0.3s;
+}
+
+header h1:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 15px white,
+               0 0 30px cyan,
+               0 0 50px blue;
+}
+/* MAIN WRAPPER */
+.media-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 50px;
+}
+
+/* IMAGE LEFT SIDE */
+.image-box img {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.15),
+              0 0 60px rgba(120, 180, 255, 0.2);
+}
+
+/* VIDEO RIGHT SIDE */
+.video-box video {
+  width: 500px;
+  height: 300px;
+  border-radius: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.15),
+              0 0 60px rgba(120, 180, 255, 0.2);
+  object-fit: cover;
+}
+
+/* RESPONSIVE (mobile fix) */
+@media (max-width: 1100px) {
+  .media-container {
+    flex-direction: column;
+  }
+}
+
+body {
+  background: black;
+}
+
+/* MAIN TEXT STYLE */
+.galaxy-text {
+  color: white;
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: center;
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+
+  /* GLOW EFFECT */
+  text-shadow:
+    0 0 5px white,
+    0 0 10px white,
+    0 0 20px #ffffff,
+    0 0 40px #cce6ff,
+    0 0 60px #99ccff;
+
+  /* ANIMATION */
+  animation: glowPulse 2.5s infinite ease-in-out;
+}
+

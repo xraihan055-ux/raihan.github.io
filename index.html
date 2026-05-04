@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Big Planetarium</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<header>
+  <h1>🌌 BIG PLANETARIUM</h1>
+
+  <nav>
+    <button class="nav-btn active-btn" onclick="showPage('home', this)">Home</button>
+    <button class="nav-btn" onclick="showPage('mercury', this)">Mercury</button>
+    <button class="nav-btn" onclick="showPage('venus', this)">Venus</button>
+    <button class="nav-btn" onclick="showPage('earth', this)">Earth</button>
+    <button class="nav-btn" onclick="showPage('mars', this)">Mars</button>
+    <button class="nav-btn" onclick="showPage('jupiter', this)">Jupiter</button>
+    <button class="nav-btn" onclick="showPage('saturn', this)">Saturn</button>
+    <button class="nav-btn" onclick="showPage('uranus', this)">Uranus</button>
+    <button class="nav-btn" onclick="showPage('neptune', this)">Neptune</button>
+    <button class="nav-btn" onclick="showPage('sun', this)">Sun</button>
+    <button class="nav-btn" onclick="showPage('moon', this)">Moon</button>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="page active">
+  <div class="planet-card frame-bottom">
+    <h2>THE UNIVERSE MILKY WAY GALAXY</h2>
+    <p> The universe is the totality of everything that exists, including all space, time, matter, and energy.
+   It is unimaginably vast and contains countless galaxies, each made up of billions of stars, along with planets, moons, comets, and other celestial bodies.
+    The observable universe alone stretches about 93 billion light-years across, meaning the light from its farthest edges has taken billions of years to reach us. 
+    Beyond what we can observe, the universe may be even larger—or possibly infinite—but we cannot currently see or measure it.
+    Scientists believe the universe began around 13.8 billion years ago with the Big Bang. At that moment, all matter and energy were compressed into an extremely hot and dense point, which then rapidly expanded. 
+    As the universe cooled, particles formed atoms, and eventually gravity pulled matter together to create stars and galaxies. Over billions of years, these structures continued to evolve, leading to the complex universe we see today.
+     Stars are born in clouds of gas and dust, live for millions or billions of years, and eventually die in dramatic events like supernovae, sometimes forming black holes or neutron stars.
+    One of the most fascinating aspects of the universe is that most of it is still unknown. Ordinary matter, like stars and planets, makes up only a small portion of the cosmos. Scientists have discovered that about 27% of the universe is dark matter, which cannot be seen directly but is detected through its gravitational effects.
+     Even more mysterious is dark energy, which is believed to make up about 68% of the universe and is responsible for its accelerating expansion. Despite advanced technology and space exploration, much about these components remains a mystery.
+     The universe is constantly changing and expanding. Galaxies are moving away from each other, meaning the universe is getting larger over time. This expansion suggests that in the distant future, galaxies may become more isolated as space stretches further apart.
+      Studying the universe helps scientists understand not only where we come from, but also what might happen in the far future. It remains one of the greatest mysteries and most exciting areas of science, inspiring curiosity about our place in the cosmos.
+</p>
+
+<div class="media-container">
+
+  <!-- LEFT SIDE (2 IMAGES) -->
+  <div class="left-box">
+
+    <div class="image-box">
+      <img src="images/universe.jpg" alt="Universe">       
+    </div>
+
+    <div>
+          The Milky Way Galaxy is a large barred spiral galaxy, home to more than 100 billion stars, as well as planets, star clusters, gas, and dust bound together by gravity.<br>
+           It has a central supermassive black hole (Sagittarius A*) with a mass equivalent to 4 million Suns. It greatly affects the dynamics of stars and gas in the galactic centre.
+            The diameter of the Milky Way is approximately 100,000-120,000 light-years,<br> with our Solar System situated in one of its spiral arms (the Orion Arm) some 27,000 light-years from the galactic center.
+The galaxy can be divided into three major components: the central bulge (a dense, older star cluster), <br>the disk (a flat region where the majority of stars, including the Sun, reside), 
+and the halo (which surrounds the galaxy and is made up of older star clusters and dark matter). The spiral arms are not rigid structures, <br>but rather regions where the density of stars and gas is temporarily increased as they travel around the galaxy.
+The Milky Way is a member of a galaxy group called the Local Group, which contains over 50 galaxies including the Andromeda Galaxy and the Triangulum Galaxy. The Milky Way and 
+Andromeda are gradually attracted towards each other by gravity and are expected to merge in 4 to 5 billion years to form a new, larger galaxy,<br> sometimes referred to as "Milkomeda".
+The galaxy is also in constant evolution with the birth and death of stars. Large stars have short lifetimes and explode as supernovae, while smaller stars such as the Sun live for billions of years. <br>
+These events return material to the galaxy, seeding it with the elements required to create new generations of stars, planets and even life.<br>
+The Milky Way is not alone in space - it is moving at hundreds of kilometers per second and is affected by clusters of other galaxies and even invisible dark matter structures, making it an ever-evolving system.<br>
+
+
+    </div>
+
+    <div class="image-box">
+      <img src="images/milky way.jpg" alt="Milky Way">
+    </div>
+  <div>
+    Space is the huge and almost endless area that exists beyond Earths atmosphere.<br>
+     It is not empty at all—it is filled with many amazing things like stars, planets, moons, asteroids, comets, nebulae, galaxies, and even invisible dark matter that helps hold everything together.<br>
+      Stars are huge glowing balls of gas that give out light and heat,and they are formed inside large clouds of gas and dust called nebulae. Planets are formed around stars and move in fixed paths called orbits because of gravity, 
+      while moons move around planets and can have different surfaces like rocky, icy, or volcanic. There are also smaller space objects like asteroids, meteoroids, and comets, often called space rocks,
+       which travel through space and sometimes enter Earths atmosphere as meteors or land on the surface as meteorites.
+Space is always changing. Stars are born, live for a very long time, and then die in huge explosions called supernovae.These explosions release important elements like carbon and oxygen, which later help form new stars, planets, and even life.
+ Our Solar System is located in one of the spiral arms of the Milky Way galaxy, and everything in it moves around the center of the galaxy, where there is a supermassive black hole. The universe is also expanding, which means galaxies are slowly moving away from each other.<br>
+  Overall, space is like a never-ending cycle of creation and destruction, where everything is connected. In fact, even we humans are made from elements that were once formed inside ancient stars, which means we are truly made of stardust.
+  </div>
+  </div>
+
+  <!-- RIGHT SIDE (VIDEO) -->
+  <div class="video-box">
+    <video width="500" height="300" controls autoplay loop>
+      <source src="video/videoplayback.mp4" type="video/mp4">
+      
+    </video>
+ 
+</div>
+<audio src="audio/audio-soundscapes-space-atmosphere.mp3" autoplay loop></audio>
+</section>
+
+<!-- PLANET TEMPLATE -->
+<section id="mercury" class="page">
+  <div class="planet-card frame-bottom">
+    <img src="images/mercury.jpg">
+    <h2>Mercury</h2>
+    <p>Closest planet to the Sun.Mercury is the smallest planet and closest to the Sun in our Solar System. Being the closest planet to the Sun,<br>
+       Mercury has a wide range of temperatures,from very hot during the day to very cold at night.<br>
+       Mercury's surface is rocky, with many craters like the Earth's Moon, as a result of being bombarded by meteoroids for billions of years.<br>
+        It has a thin atmosphere, so it cannot retain heat or shield itself from meteoroids. <br>
+       The planet's daytime temperatures can vary from 430°C to night-time temperatures of -180°C.<br>
+       Mercury has a very unusual type of motion. It is the fastest planet, completing a lap around the Sun in just 88 Earth days.<br>
+       But it spins very slowly, so a day (sunrise to sunrise) on Mercury is equivalent to 176 Earth days.<br>
+       Although Mercury is the closest planet to the Sun, it is not the hottest planet, that honour belongs to Venus because of its dense atmosphere.<br> 
+       It doesn't have any moons or rings.In summary, Mercury is an intriguing planet with extreme temperatures, rapid orbit, and numerous craters,<br>
+        offering clues about the early Solar System.<br>
+            </p>
+  </div>
+</section>
+
+<section id="venus" class="page">
+  <div class="planet-card frame-bottom">
+    <img src="images/venus.jpg">
+    <h2>Venus</h2>
+    <p>Hottest planet.Venus is the second planet from the Sun, and is sometimes referred to as Earth's "sister planet" due to its physical similarities.<br>
+      But it has very different - and much harsher - conditions. Venus is the hottest planet in our Solar System, with an average temperature of 465°C.<br>
+      This is due to its dense atmosphere, which is primarily composed of carbon dioxide, creating a strong greenhouse effect. It also has thick clouds of sulfuric acid,<br>
+       obscuring the planet's surface from view. Venus has a rocky surface with many volcanoes, plains and mountains. In fact, there may be ongoing volcanic activity on the planet.<br>
+        Venus's atmosphere is very thick - around 90 times thicker than Earth's, equivalent to being underwater on Earth.Venus has many odd characteristics, including its rotation.<br>
+         Not only does it rotate in the opposite direction to most planets, but it also rises in the west and sets in the east. And, a Venusian day (time to complete one rotation) <br>
+         lasts longer than a Venusian year (time it takes to orbit the Sun) - Venus takes about 243 Earth days to rotate on its axis and just 225 Earth days to complete a single orbit of the Sun.
+          Venus does not have any moons or rings.It's a beautiful planet as the brightest in the sky, but a hostile and extreme environment,which helps us learn about climate change and atmospheres.<br>
+</p>
+  </div>
+</section>
+
+<section id="earth" class="page">
+  <div class="planet-card frame-bottom">
+    <img src="images/earth.jpg">
+    <h2>Earth</h2>
+    <p>Earth is the third planet from the Sun and the only place we know where life exists. It has the perfect conditions for living things, mainly because of its atmosphere,<br> 
+      which is made up of nitrogen and oxygen. This atmosphere helps us breathe and also protects us from harmful radiation while keeping the planet warm through something called<br>
+       the greenhouse effect. Around 71% of Earth is covered in water, mostly oceans, which help control the climate and support many forms of life. Inside the Earth, there are different <br>
+       layers like the crust, mantle, and core, and the movement inside these layers causes plate tectonics. This is why continents slowly move and why earthquakes and volcanoes happen.
+        Earth also has a strong magnetic field that protects it from solar winds. The atmosphere is divided into layers, and weather happens in the lowest one, affecting things like rain,
+         wind, and temperature. Earth is located in the “habitable zone,” meaning it is at the right distance from the Sun for liquid water to exist. It spins on its axis every 24 hours,<br>
+          which gives us day and night, and it takes 365 days to orbit the Sun, creating seasons. The Moon is Earth’s natural satellite, and it helps control ocean tides and keeps Earth stable.
+           There are many different habitats on Earth, like deserts, forests, oceans, and ice caps, all supporting a huge variety of plants and animals. All these living things are connected in 
+           ecosystems that help keep nature balanced. However, human activities are causing problems like pollution and climate change, so it is important for us to take care of our planet and 
+           use resources wisely for the future.
+
+</p>
+  </div>
+</section>
+
+<section id="mars" class="page">
+  <div class="planet-card frame-bottom">
+    <img src="images/mars.jpg">
+    <h2>Mars</h2>
+    <p>Mars, often called the Red Planet, gets its name from the iron-rich dust on its surface that gives it a reddish color. It is the fourth planet from the Sun and has a very thin atmosphere 
+      made mostly of carbon dioxide, which means it cannot support human life as it is. Temperatures on Mars can be extremely cold, especially at night, and there are often strong dust storms 
+      that can cover the entire planet. One of the most interesting features of Mars is Olympus Mons, the tallest volcano in the solar system, along with Valles Marineris, a massive canyon system 
+      that is much larger than the Grand Canyon on Earth. Scientists have found strong evidence that water once existed on Mars, such as dried-up riverbeds and minerals that form in water, which makes
+      it an important place in the search for possible past life. Mars also has two small moons, Phobos and Deimos, which are thought to be captured asteroids. Because of its similarities to Earth, 
+      Mars is a major focus for space exploration, and space agencies like NASA are studying it closely with rovers and missions, with future plans to send humans there one day.<br>
+</p>
+</section>
+
+<section id="jupiter" class="page">
+  <div class="planet-card frame-bottom">
+    <img src="images/juiputer.jpg">
+    <h2>Jupiter</h2>
+    <p>Jupiter is the largest planet in the solar system and is known as a gas giant because it is mostly made of hydrogen and helium,
+       with no solid surface like Earth. It is so massive that all the other planets could fit inside it. One of Jupiters most famous 
+       features is the Great Red Spot, a huge storm that has been raging for over 300 years and is even bigger than Earth. The planet 
+       has a very strong magnetic field, which is the most powerful of any planet in the solar system. Jupiter also has more than 90 moons,
+        including Ganymede, the largest moon in the solar system, which is even bigger than the planet Mercury. Other important moons include 
+        Europa, which may have an ocean beneath its icy surface, and Io, which is very active with volcanoes. Jupiter’s strong gravity helps 
+        protect the inner planets, including Earth, by pulling in or deflecting comets and asteroids that might otherwise collide with them. 
+        It also has a faint ring system and takes about 12 Earth years to complete one orbit around the Sun,
+        making it an important and powerful planet in our solar system..</p>
+  </div>
+</section>
+
+<section id="saturn" class="page">
+  <div class="planet-card frame-bottom">
+    <img src="images/saturn.jpg">
+    <h2>Saturn</h2>
+    <p>Saturn is one of the most fascinating planets in the solar system and is best known for its stunning ring system, which is made<br>
+       up of ice, rock, and dust particles. It is the second-largest planet after Jupiter and is classified as a gas giant, meaning it is
+        mostly composed of hydrogen and helium rather than having a solid surface. One interesting fact about Saturn is that it is the only
+         planet less dense than water, so in theory, it could float if there were a large enough ocean. Saturn has over 80 moons, with Titan 
+         being the largest and most special because it has a thick atmosphere and lakes of liquid methane on its surface, making it somewhat 
+         similar to early Earth. The planet experiences strong winds and storms in its atmosphere, and its rings are not static—they are constantly
+          changing and moving. Saturn takes about 29 Earth years to orbit the Sun, and its beauty, especially its bright and wide rings, makes it one
+           of the most visually impressive planets in our solar system.
+</p>
+  </div>
+</section>
+
+<section id="uranus" class="page">
+  <div class="planet-card frame-bottom">
+    <img src="images/uranus.jpg">
+    <h2>Uranus</h2>
+    <p>Uranus is a pale blue-green planet and is known as an ice giant because it is mostly made of icy materials like water,
+       methane, and ammonia. Its blue-green color comes from methane gas in its atmosphere, which absorbs red light and reflects blue light. 
+       One of the most unusual things about Uranus is that it spins on its side, likely due to a massive collision long ago, which causes
+        extreme seasons that can last over 20 years each. The planet has a very cold atmosphere, making it one of the coldest planets in
+         the solar system, with temperatures dropping as low as -224°C. Uranus also has a faint ring system, although it is not as bright or 
+         noticeable as Saturn’s rings. It has 27 known moons, many of which are named after characters from the works of William Shakespeare 
+         and Alexander Pope. The atmosphere of Uranus is made mostly of hydrogen and helium, with methane giving it its unique color, and it
+          experiences strong winds and storms despite its cold temperatures. Because it is so far from the Sun, Uranus takes about 84 Earth years 
+          to complete one orbit, making its seasons incredibly long and unusual compared to other planets.</p>
+  </div>
+</section>
+
+<section id="neptune" class="page">
+  <div class="planet-card frame-bottom">
+    <img src="images/neptune.jpg">
+    <h2>Neptune</h2>
+    <p>Neptune is the farthest planet from the Sun and is known for its deep blue color, which comes from methane gas in its atmosphere.
+       It is an ice giant, similar to Uranus, and is mainly made up of hydrogen, helium, and methane. Neptune has the strongest winds in
+        the entire solar system, reaching extremely high speeds, and its atmosphere is very active with storms and weather patterns,
+         including the famous Great Dark Spot, which is similar to Jupiters storm but can appear and disappear over time. Because it is 
+         so far from the Sun, Neptune is very cold and takes about 165 Earth years to complete one orbit. The planet has 14 known moons,
+          with Triton being the largest, and it is unique because it orbits Neptune in the opposite direction compared to most moons, which
+           suggests it may have been captured by Neptune’s gravity. Neptune also has faint rings and remains one of the least explored planets,
+            making it a fascinating subject for future space research.</p>
+  </div>
+</section>
+
+<section id="sun" class="page">
+  <div class="planet-card frame-bottom">
+    <img src="images/sun.jpg">
+    <h2>Sun</h2>
+    <p> The Sun is a star at the centre of our solar system, comprising 99.8% of its mass.<br>
+               It consists mainly of hydrogen and helium and generates energy via nuclear fusion reactions.<br>
+                This fuels life on Earth with heat and light. The Sun keeps the planets in the solar system in orbit,<br> 
+                and solar activity like flares and sunspots can impact Earth's space weather and technological systems.</p>
+  </div>
+</section>
+
+<section id="moon" class="page">
+  <div class="planet-card frame-bottom">
+    <img src="images/moon.jpg">
+    <h2>Moon</h2>
+    <p>The Moon is the only natural satellite of Earth and the fifth-largest in the solar system.<br>
+              It is made of rock and has a rocky surface with craters, mountains and plains resulting from past volcanic eruptions.<br>
+               The Moon stabilises the Earth's tilt and is responsible for tides. It has no atmosphere and experiences very cold temperatures. <br>
+               Humans first landed on the Moon during the Apollo missions, with the first Moonwalk by Neil Armstrong in 1969.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-glow">
+  <h3>🌌 THE MILKY WAY GALAXY</h3>
+  <p>Explore the universe from your Own Screen Live</p>
+
+  <div class="social-icons">
+    <a href="#">🌐</a>
+    <a href="#">📸</a>
+    <a href="#">🐦</a>
+    <a href="#">▶</a>
+  </div>
+
+  <p class="copy">© 2026 Big Planetarium</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
